@@ -1,0 +1,147 @@
+body {
+    padding: 15px 0;
+}
+
+th, td {
+    white-space: nowrap;
+    text-align: center;
+}
+
+table {
+    font-size: 12px;
+}
+
+.add b {
+    color: #27ae60;
+}
+
+.back b {
+    color: #C81D1D;
+}
+
+.sum b {
+    color: #2ebdec;
+}
+
+.itog.prepay {
+    font-weight: normal !important;
+    color: inherit !important;
+}
+
+.itog.prepay b {
+    color: #ff9100 !important;
+}
+
+.plus {
+    color: #27ae60;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.minus {
+    color: #C81D1D;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.prepay {
+    color: #ff9100;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.all_plus, .sum_client, .sum_carrier {
+    background: #27ae60;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 3px;
+    padding: 0 5px;
+}
+
+.all_minus, .debt_client, .debt_carrier {
+    background: #C81D1D;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 3px;
+    padding: 0 5px;
+}
+
+.all_itog {
+    background: #2ebdec;
+    color: #fff;
+    font-size: 14px;
+    padding: 0 5px;
+}
+
+.all_prepay {
+    background: #ff9100;
+    color: #fff;
+    font-size: 14px;
+    padding: 0 5px;
+    margin-bottom: 3px;
+}
+
+table {
+    position: relative;
+    top: -1px;
+}
+
+.table-scroll {
+    position: relative;
+    height: 60vh;
+}
+
+thead {
+    top: -1px;
+    position: sticky;
+}
+
+.form {
+    display: flex;
+    gap: 30px;
+    background: whitesmoke;
+    border-radius: 5px;
+    padding: 15px;
+    align-items: center;
+    height: max-content;
+}
+
+.ui-ctl+.ui-ctl{
+    margin-left: 0;
+}
+
+.itog {
+    text-align: left;
+    font-size: 18px;
+}
+
+th {
+    background: #575757 !important;
+    color: #fff !important;
+}
+
+select:focus {
+    box-shadow: none !important;
+}
+
+.info_modal{
+    display: none;
+    position: absolute;
+    padding: 15px;
+    border-radius: 5px;
+    background: #fff;
+    z-index: 99999;
+    border: 3px solid #000;
+    text-align: left;
+    font-size: 16px;
+}
+
+.focus_string{
+    cursor: pointer;
+}
+
+.grid_form{
+    display: grid;
+    grid-template-columns: 150px 10px 150px;
+    align-items: center;
+}
